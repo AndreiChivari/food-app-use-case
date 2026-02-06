@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\food-order-use-case\bin\Debug\food-order-use-case.exe.config
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\food-order-use-case\bin\Debug\food-order-use-case.exe
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\food-order-use-case\bin\Debug\food-order-use-case.pdb
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\food-order-use-case\obj\Debug\food-order-use-case.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\food-order-use-case\obj\Debug\food-order-use-case.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\food-order-use-case\obj\Debug\food-order-use-case.exe
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\food-order-use-case\obj\Debug\food-order-use-case.pdb
+C:\Users\User\Desktop\INFO\ANUL III\PAWD\repos_exam\food-order-use-case\obj\Debug\food-order-use-case.exe.config
